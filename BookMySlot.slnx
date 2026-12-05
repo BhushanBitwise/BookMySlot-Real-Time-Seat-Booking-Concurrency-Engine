@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BookMySlot.API/BookMySlot.API.csproj" />
+    <Project Path="src/BookMySlot.Application/BookMySlot.Application.csproj" />
+    <Project Path="src/BookMySlot.Domain/BookMySlot.Domain.csproj" />
+    <Project Path="src/BookMySlot.Infrastructure/BookMySlot.Infrastructure.csproj" />
+  </Folder>
+</Solution>
